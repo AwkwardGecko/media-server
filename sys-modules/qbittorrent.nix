@@ -8,7 +8,7 @@
     webuiPort      = 8200;
     
     serverConfig = {
-      extraArgs = [ "--confirm-legal-notice" ];
+      #extraArgs = [ "--confirm-legal-notice" ];
       LegalNotice.Accepted = true;
       #UMask = 0002;
       BitTorrent = {
