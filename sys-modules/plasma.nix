@@ -6,7 +6,7 @@
     displayManager = {
       sddm.enable = true;
       sddm.wayland.enable = false;
-      defaultSession = "plasmax11";
+      defaultSession = "plasma";
       # defaultSession = "plasmawayland"
       autoLogin = {
         enable = false;
