@@ -28,7 +28,7 @@
       intel-vaapi-driver
       #intel-media-sdk
       libva-vdpau-driver
-      intel-ocl
+      #intel-ocl
       libva-utils
     ];
   };
