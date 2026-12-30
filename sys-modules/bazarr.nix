@@ -9,9 +9,10 @@
     enable = true;
     user = "bazarr";
     group = "media";
+    openFirewall = true;
+
     settings.general = {
      port = 6767;
     };
-    openFirewall = true;
   };
 }
