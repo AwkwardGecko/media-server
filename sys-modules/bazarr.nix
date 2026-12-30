@@ -9,7 +9,9 @@
     enable = true;
     user = "bazarr";
     group = "media";
-    listenPort = 6767;
+    settings.general = {
+     port = 6767;
+    };
     openFirewall = true;
   };
 }
